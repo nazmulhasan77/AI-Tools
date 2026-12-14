@@ -25,6 +25,7 @@ MCP is an open standard by Anthropic for securely connecting AI assistants to ex
 | [MCP Brave Search](https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search) | Brave Search API for real-time web results |
 | [MCP Puppeteer](https://github.com/modelcontextprotocol/servers/tree/main/src/puppeteer) | Browser automation and web scraping |
 | [MCP Slack](https://github.com/modelcontextprotocol/servers/tree/main/src/slack) | Slack workspace messaging and channel history |
+| [Lead Scorer MCP](https://lead-scorer.com/docs/mcp) | OAuth-connected B2B marketing and sales workspace for market monitoring, LinkedIn scheduling, prospect qualification, and opportunity tracking |
 
 ## Agent Skill & Orchestration Frameworks
 
