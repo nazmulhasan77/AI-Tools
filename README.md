@@ -67,6 +67,7 @@ For serious developers and researchers, we maintain **dedicated sub-directories*
 - [ToolLLM / ToolBench](https://github.com/OpenBMB/ToolBench) – Framework and benchmark for evaluating LLMs on 16,000+ real-world REST APIs.
 - [LangChain Tools](https://python.langchain.com/docs/integrations/tools/) – Extensive library of pre-built tools and function-calling wrappers for LLM agents.
 - [AutoGen](https://microsoft.github.io/autogen/) – Microsoft's framework for building multi-agent conversational systems with tool use.
+- [AutoCat MCP](https://github.com/ij8055563-wq/Autocat-mec) – Read-only MCP server that scores Solana token risk from free public data: RugCheck score with its open risk flags, mint and freeze authority, LP lock, top holder, Token-2022 transfer fee, price and liquidity, plus 50 decoded Solana error fixes. No wallet, API key or sign-up.
 
 ## ⚡ Local LLM Run-times & Inference Engines
 
