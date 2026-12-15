@@ -26,6 +26,7 @@ MCP is an open standard by Anthropic for securely connecting AI assistants to ex
 | [MCP Puppeteer](https://github.com/modelcontextprotocol/servers/tree/main/src/puppeteer) | Browser automation and web scraping |
 | [MCP Slack](https://github.com/modelcontextprotocol/servers/tree/main/src/slack) | Slack workspace messaging and channel history |
 | [Lead Scorer MCP](https://lead-scorer.com/docs/mcp) | OAuth-connected B2B marketing and sales workspace for market monitoring, LinkedIn scheduling, prospect qualification, and opportunity tracking |
+| [AutoCat MCP](https://github.com/ij8055563-wq/Autocat-mec) | Solana token risk data from free public sources: RugCheck score with its open risk flags, mint and freeze authority, LP lock, top holder, Token-2022 transfer fee, price and liquidity, plus 50 decoded Solana error fixes; read-only, no wallet or API key |
 
 ## Agent Skill & Orchestration Frameworks
 
