@@ -218,6 +218,7 @@ For serious developers and researchers, we maintain **dedicated sub-directories*
 ## 📈 Business, Marketing & SEO
 
 - [Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) – Claude Code plugin with skills for technical SEO audits, structured data and search visibility.
+- [Improvado AI Agent](https://improvado.io/products/ai-agent) – AI agent for analyzing connected marketing data, visualizing campaign results and scheduling reports.
 - [Surfer SEO](https://surferseo.com/) – Optimize content with SEO focus.  
 - [NameSnack](https://www.namesnack.com/) – AI-generated business names.  
 - [Tidio](https://www.tidio.com/) – AI chatbot for websites.
