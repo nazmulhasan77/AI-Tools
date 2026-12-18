@@ -219,4 +219,4 @@ For serious developers and researchers, we maintain **dedicated sub-directories*
 - [Surfer SEO](https://surferseo.com/) – Optimize content with SEO focus.  
 - [NameSnack](https://www.namesnack.com/) – AI-generated business names.  
 - [Tidio](https://www.tidio.com/) – AI chatbot for websites.
-
+- [Transformer.gg](https://transformer.gg/?utm_source=github&utm_medium=referral&utm_campaign=backlinks&utm_content=listing) – AI agents can find X creators and manage sponsored posts through MCP.
