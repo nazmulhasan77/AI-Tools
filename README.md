@@ -153,6 +153,7 @@ For serious developers and researchers, we maintain **dedicated sub-directories*
 - [Haiper](https://www.haiper.ai/) – AI-generated cinematic videos.  
 - [Heygen](https://www.heygen.com/) – Talking avatars with face sync.  
 - [CapCut AI](https://www.capcut.com/tools/ai-tools) – Easy AI video editor by ByteDance.  
+- [Vidmoat](https://vidmoat.com/?utm_source=nazmulhasan77-ai-tools&utm_medium=directories-bot&utm_campaign=2026-12-16-pm) – Browser video editor with an AI agent that edits your footage on a real timeline: captions, colour, music, voiceover and AI shots.  
 
 ## 🗣️ Voice, Speech & Audio
 
