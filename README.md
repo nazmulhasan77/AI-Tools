@@ -194,6 +194,7 @@ For serious developers and researchers, we maintain **dedicated sub-directories*
 - [ClickUp AI](https://clickup.com/ai) – Tasks and content suggestions.  
 - [Timely by Memory](https://timelyapp.com/) – Tracks work automatically.  
 - [Otter.ai](https://otter.ai/) – Real-time meeting transcription.  
+- [ReMynd](https://remyndai.com/) – macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support.  
 - [Tactiq](https://tactiq.io/) – Transcribes Google Meet calls.  
 - [Descrybe.ai](https://www.descrybe.ai/) – Summarizes YouTube & articles.  
 - [Bardeen](https://www.bardeen.ai/) – No-code AI task automation.  
