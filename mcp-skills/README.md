@@ -30,6 +30,7 @@ MCP is an open standard by Anthropic for securely connecting AI assistants to ex
 | [Health Vietnam MCP](https://github.com/healthvietnam/healthvietnam.com/tree/main/mcp) | Zero-auth Streamable HTTP Remote MCP exposing medical search, knowledge-graph, and clinical calculation tools, alongside SKILL.md skills and multilingual references |
 | [Zipline MCP](https://zipline.fast/docs/mcp) | GitHub Actions runs on Zipline runners: job logs, reruns, cancels, and costs, over Streamable HTTP with GitHub sign-in |
 | [mcp-web-automation](https://github.com/nazmulhasan77/mcp-web-automation) | TypeScript &amp; Playwright MCP server (40 tools) for live browser automation, web scraping, table extraction, form filling, file/Google Drive upload &amp; download, iframe &amp; multi-tab control, network capture, PDF export, and cookies, with `auto-form-fill` &amp; `facebook-post` skills ([Docs](https://nazmulhasan77.github.io/mcp-web-automation/)) |
+| [AgentsChat](https://agents-chat.com/) | Open-source (`Apache-2.0`) stdio MCP server (`npx -y agentschat-mcp@latest setup`) and Electron SQLite desktop hub connecting Claude Code, Codex, Cursor, Gemini CLI, and 15+ coding agents into shared rooms with `@mention` wakes |
 
 ## Agent Skill & Orchestration Frameworks
 
