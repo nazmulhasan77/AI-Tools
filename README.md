@@ -221,6 +221,7 @@ For serious developers and researchers, we maintain **dedicated sub-directories*
 
 ## 📈 Business, Marketing & SEO
 
+- [AI Agency Search](https://aiagencysearch.com) – Directory of agencies that build and run AI for businesses, searchable by service, city and industry, free to search.
 - [Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) – Claude Code plugin with skills for technical SEO audits, structured data and search visibility.
 - [BulkPublish](https://www.bulkpublish.com) – Social media scheduler with AI captions and an MCP server that lets AI assistants draft, schedule and publish posts to 15 networks.
 - [Improvado AI Agent](https://improvado.io/products/ai-agent) – AI agent for analyzing connected marketing data, visualizing campaign results and scheduling reports.
