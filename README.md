@@ -148,6 +148,7 @@ For serious developers and researchers, we maintain **dedicated sub-directories*
 - [Synthesia](https://www.synthesia.io/) – Avatar-led AI video presenter.  
 - [Runway ML](https://runwayml.com/) – AI video editing & effects.  
 - [Descript](https://www.descript.com/) – Edit videos by editing text.  
+- [GenPlenty](https://genplenty.com/image-to-video) – Compares credit estimates across output resolutions before animating a still image from a motion prompt.
 - [Kaiber](https://www.kaiber.ai/) – Create video animations from text.  
 - [LobbyClip](https://www.lobbyclip.com/) – Turns two photos of friends, couples or pets into short Hotel Lobby-style duo videos; paid generation with a limited trial.  
 - [Crayo](https://www.crayo.ai/) – Social media video generation.  
